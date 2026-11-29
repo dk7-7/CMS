@@ -1,0 +1,102 @@
+- generic [ref=f3e2]:
+  - generic [ref=f3e3]:
+    - banner [ref=f3e4]:
+      - generic [ref=f3e5]:
+        - button "CMS" [ref=f3e6] [cursor=pointer]
+        - generic [ref=f3e11]:
+          - textbox "Untitled Page" [ref=f3e12]: Visual Page
+          - generic [ref=f3e13]: Visual Page Builder
+      - generic [ref=f3e14]:
+        - generic [ref=f3e15]:
+          - button "1280px" [ref=f3e16] [cursor=pointer]
+          - button "768px" [ref=f3e20] [cursor=pointer]
+          - button "375px" [ref=f3e24] [cursor=pointer]
+        - generic [ref=f3e29]:
+          - button "Undo (Ctrl+Z)" [disabled] [ref=f3e30] [cursor=pointer]
+          - button "Redo (Ctrl+Y)" [disabled] [ref=f3e34] [cursor=pointer]
+      - generic [ref=f3e38]:
+        - generic "Last saved at 12:46:50 PM" [ref=f3e236]: Save Failed
+        - button "CMS Collections & Datasets" [ref=f3e41] [cursor=pointer]
+        - button "Version History & Restore" [ref=f3e46] [cursor=pointer]
+        - button "Page SEO & URL Settings" [ref=f3e51] [cursor=pointer]
+        - button "Preview" [ref=f3e55] [cursor=pointer]
+        - button "Save Draft" [ref=f3e60] [cursor=pointer]
+        - button "Publish" [ref=f3e61] [cursor=pointer]
+    - generic [ref=f3e66]:
+      - complementary [ref=f3e67]:
+        - generic [ref=f3e68]:
+          - button "Add Elements" [ref=f3e69] [cursor=pointer]
+          - button "Layers (4)" [active] [ref=f3e74] [cursor=pointer]
+        - generic [ref=f3e321]:
+          - generic [ref=f3e322]:
+            - generic [ref=f3e323]: DOM Hierarchy
+            - generic [ref=f3e324]: 4 elements
+          - generic [ref=f3e325]:
+            - generic [ref=f3e326] [cursor=pointer]:
+              - generic [ref=f3e327]: Hero Section
+              - generic [ref=f3e332]:
+                - button "Hide Element" [ref=f3e333]
+                - button "Lock Element" [ref=f3e337]
+            - generic [ref=f3e342] [cursor=pointer]:
+              - generic [ref=f3e343]: Hero Heading
+              - generic [ref=f3e347]:
+                - button "Move Up" [disabled] [ref=f3e348]
+                - button "Move Down" [ref=f3e351]
+                - button "Hide Element" [ref=f3e354]
+                - button "Lock Element" [ref=f3e358]
+            - generic [ref=f3e363] [cursor=pointer]:
+              - generic [ref=f3e364]: Subtitle
+              - generic [ref=f3e369]:
+                - button "Move Up" [ref=f3e370]
+                - button "Move Down" [ref=f3e373]
+                - button "Hide Element" [ref=f3e376]
+                - button "Lock Element" [ref=f3e380]
+            - generic [ref=f3e385] [cursor=pointer]:
+              - generic [ref=f3e386]: Call to Action
+              - generic [ref=f3e395]:
+                - button "Move Up" [ref=f3e396]
+                - button "Move Down" [disabled] [ref=f3e399]
+                - button "Hide Element" [ref=f3e402]
+                - button "Lock Element" [ref=f3e406]
+      - generic [ref=f3e171]:
+        - generic [ref=f3e172]:
+          - button "Zoom Out (-10%)" [ref=f3e173] [cursor=pointer]
+          - generic [ref=f3e177]: 63%
+          - button "Zoom In (+10%)" [ref=f3e178] [cursor=pointer]
+          - button "Fit" [ref=f3e183] [cursor=pointer]
+          - button "Reset Zoom to 100%" [ref=f3e190] [cursor=pointer]
+        - generic [ref=f3e199]:
+          - generic: Hero Section
+          - generic [ref=f3e200]:
+            - generic [ref=f3e201]:
+              - generic: Hero Heading
+              - heading "Build Exceptional Web Experiences with Speed" [level=1] [ref=f3e202]
+            - generic [ref=f3e203]:
+              - generic: Subtitle
+              - paragraph [ref=f3e205]: Design responsive, high-converting digital experiences with precision snapping, 8-point handles, and live CMS binding.
+            - generic [ref=f3e206]:
+              - generic: Call to Action
+              - generic [ref=f3e207] [cursor=pointer]: Explore CMS Collections
+      - complementary [ref=f3e208]:
+        - generic [ref=f3e209]:
+          - heading "Page Settings" [level=3] [ref=f3e210]
+          - paragraph [ref=f3e211]: Configure global SEO metadata and page attributes.
+        - generic [ref=f3e212]:
+          - generic [ref=f3e213]:
+            - generic [ref=f3e214]: Page Title
+            - textbox "Home, About, Pricing..." [ref=f3e215]: Visual Page
+          - generic [ref=f3e216]:
+            - generic [ref=f3e217]: URL Slug
+            - generic [ref=f3e218]:
+              - generic [ref=f3e219]: /pages/
+              - textbox "slug-name" [ref=f3e220]: visual-page
+          - generic [ref=f3e221]:
+            - generic [ref=f3e222]: Meta Description
+            - textbox "Search engine summary..." [ref=f3e223]: Designed visually with Aether Visual Page Builder.
+          - generic [ref=f3e224]:
+            - generic [ref=f3e225]: OG Social Image URL
+            - textbox "https://..." [ref=f3e227]
+        - generic [ref=f3e229]:
+          - generic [ref=f3e230]: Canvas Hint
+          - paragraph [ref=f3e234]: Click any element on the visual canvas to inspect and edit its properties.
+  - status [ref=f3e235]

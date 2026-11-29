@@ -1,0 +1,294 @@
+[     196ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=db2a6804:15803
+[    7106ms] [ERROR] Access to XMLHttpRequest at 'http://127.0.0.1:8000/api/pages/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8' from origin 'http://127.0.0.1:5173' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5173/admin/builder/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8:1
+[    7106ms] [ERROR] Autosave error: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:2756:16)
+    at Axios$1.request (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:3773:37)
+    at async http://127.0.0.1:5173/src/pages/PageBuilderPage.tsx?t=1795157972527:170:4
+    at async http://127.0.0.1:5173/src/components/builder/hooks/useAutosave.ts:21:5 @ http://127.0.0.1:5173/@vite/client:364
+[    7107ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/pages/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8:1
+[  313381ms] [ERROR] Access to XMLHttpRequest at 'http://127.0.0.1:8000/api/pages/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8' from origin 'http://127.0.0.1:5173' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5173/admin/builder/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8:1
+[  313381ms] [ERROR] Autosave error: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:2756:16)
+    at Axios$1.request (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:3773:37)
+    at async http://127.0.0.1:5173/src/pages/PageBuilderPage.tsx?t=1795157972527:170:4
+    at async http://127.0.0.1:5173/src/components/builder/hooks/useAutosave.ts:21:5 @ http://127.0.0.1:5173/@vite/client:364
+[  313382ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/pages/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8:1
+[  326535ms] [ERROR] Access to XMLHttpRequest at 'http://127.0.0.1:8000/api/pages/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8' from origin 'http://127.0.0.1:5173' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5173/admin/builder/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8:1
+[  326536ms] [ERROR] Autosave error: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:2756:16)
+    at Axios$1.request (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:3773:37)
+    at async http://127.0.0.1:5173/src/pages/PageBuilderPage.tsx?t=1795157972527:170:4
+    at async http://127.0.0.1:5173/src/components/builder/hooks/useAutosave.ts:21:5 @ http://127.0.0.1:5173/@vite/client:364
+[  326536ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/pages/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8:1
+[  330482ms] [ERROR] Access to XMLHttpRequest at 'http://127.0.0.1:8000/api/pages/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8' from origin 'http://127.0.0.1:5173' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5173/admin/builder/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8:1
+[  330482ms] [ERROR] Autosave error: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:2756:16)
+    at Axios$1.request (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:3773:37)
+    at async http://127.0.0.1:5173/src/pages/PageBuilderPage.tsx?t=1795157972527:170:4
+    at async http://127.0.0.1:5173/src/components/builder/hooks/useAutosave.ts:21:5 @ http://127.0.0.1:5173/@vite/client:364
+[  330482ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/pages/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8:1
+[  334289ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[  337462ms] [ERROR] Access to XMLHttpRequest at 'http://127.0.0.1:8000/api/pages/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8' from origin 'http://127.0.0.1:5173' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5173/admin/builder/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8:1
+[  337462ms] [ERROR] Autosave error: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:2756:16)
+    at Axios$1.request (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:3773:37)
+    at async http://127.0.0.1:5173/src/pages/PageBuilderPage.tsx?t=1795157972527:170:4
+    at async http://127.0.0.1:5173/src/components/builder/hooks/useAutosave.ts:21:5 @ http://127.0.0.1:5173/@vite/client:364
+[  337463ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/pages/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8:1
+[  347401ms] [ERROR] Access to XMLHttpRequest at 'http://127.0.0.1:8000/api/pages/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8' from origin 'http://127.0.0.1:5173' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5173/admin/builder/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8:1
+[  347402ms] [ERROR] Autosave error: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:2756:16)
+    at Axios$1.request (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:3773:37)
+    at async http://127.0.0.1:5173/src/pages/PageBuilderPage.tsx?t=1795158383321:170:4
+    at async http://127.0.0.1:5173/src/components/builder/hooks/useAutosave.ts:21:5 @ http://127.0.0.1:5173/@vite/client:364
+[  347402ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/pages/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8:1
+[  598435ms] [ERROR] Access to XMLHttpRequest at 'http://127.0.0.1:8000/api/pages/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8' from origin 'http://127.0.0.1:5173' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5173/admin/builder/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8:1
+[  598436ms] [ERROR] Autosave error: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:2756:16)
+    at Axios$1.request (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:3773:37)
+    at async http://127.0.0.1:5173/src/pages/PageBuilderPage.tsx?t=1795158634350:202:4
+    at async http://127.0.0.1:5173/src/components/builder/hooks/useAutosave.ts:21:5 @ http://127.0.0.1:5173/@vite/client:364
+[  598437ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/pages/8df05ae0-8b25-4c0a-ac7f-14ebf21dadb8:1
+[  643634ms] [ERROR] Access to XMLHttpRequest at 'http://127.0.0.1:8000/api/pages/dc54b334-307c-4f4b-9f97-3255f0fed344' from origin 'http://127.0.0.1:5173' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5173/admin/builder/dc54b334-307c-4f4b-9f97-3255f0fed344:1
+[  643635ms] [ERROR] Autosave error: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:2756:16)
+    at Axios$1.request (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:3773:37)
+    at async http://127.0.0.1:5173/src/pages/PageBuilderPage.tsx?t=1795158675983:202:4
+    at async http://127.0.0.1:5173/src/components/builder/hooks/useAutosave.ts:21:5 @ http://127.0.0.1:5173/@vite/client:364
+[  643635ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/pages/dc54b334-307c-4f4b-9f97-3255f0fed344:1
+[  658350ms] [ERROR] The final argument passed to %s changed size between renders. The order and size of this array must remain constant.
+
+Previous: %s
+Incoming: %s useEffect [, () => {
+		const prev = undo();
+		if (prev) setTree(prev);
+	}, () => {
+		const next = redo();
+		if (next) setTree(next);
+	}, (nodeId) => {
+		if (nodeId === tree.root?.id) return;
+		mutateTree((root) => {
+			const dupRec = (n) => {
+				if (n.children) {
+					const index = n.children.findIndex((c) => c.id === nodeId);
+					if (index !== -1) {
+						const target = n.children[index];
+						const clone = JSON.parse(JSON.stringify(target));
+						const regenerateIds = (item) => {
+							item.id = genId(item.type);
+							if (item.children) item.children.forEach(regenerateIds);
+						};
+						regenerateIds(clone);
+						clone.name = `${target.name || target.type} (Copy)`;
+						const newChildren = [...n.children];
+						newChildren.splice(index + 1, 0, clone);
+						return {
+							...n,
+							children: newChildren
+						};
+					}
+					return {
+						...n,
+						children: n.children.map(dupRec)
+					};
+				}
+				return n;
+			};
+			return dupRec(root);
+		});
+	}, (nodeId) => {
+		if (nodeId === tree.root?.id) return;
+		mutateTree((root) => {
+			const deleteRec = (n) => {
+				if (n.children) {
+					return {
+						...n,
+						children: n.children.filter((c) => c.id !== nodeId).map(deleteRec)
+					};
+				}
+				return n;
+			};
+			return deleteRec(root);
+		});
+		if (selectedNodeId === nodeId) setSelectedNodeId(null);
+	}, root-section] [, , () => {
+		const prev = undo();
+		if (prev) setTree(prev);
+	}, () => {
+		const next = redo();
+		if (next) setTree(next);
+	}, (nodeId) => {
+		if (nodeId === tree.root?.id) return;
+		mutateTree((root) => {
+			const dupRec = (n) => {
+				if (n.children) {
+					const index = n.children.findIndex((c) => c.id === nodeId);
+					if (index !== -1) {
+						const target = n.children[index];
+						const clone = JSON.parse(JSON.stringify(target));
+						const regenerateIds = (item) => {
+							item.id = genId(item.type);
+							if (item.children) item.children.forEach(regenerateIds);
+						};
+						regenerateIds(clone);
+						clone.name = `${target.name || target.type} (Copy)`;
+						const newChildren = [...n.children];
+						newChildren.splice(index + 1, 0, clone);
+						return {
+							...n,
+							children: newChildren
+						};
+					}
+					return {
+						...n,
+						children: n.children.map(dupRec)
+					};
+				}
+				return n;
+			};
+			return dupRec(root);
+		});
+	}, (nodeId) => {
+		if (nodeId === tree.root?.id) return;
+		mutateTree((root) => {
+			const deleteRec = (n) => {
+				if (n.children) {
+					return {
+						...n,
+						children: n.children.filter((c) => c.id !== nodeId).map(deleteRec)
+					};
+				}
+				return n;
+			};
+			return deleteRec(root);
+		});
+		if (selectedNodeId === nodeId) setSelectedNodeId(null);
+	}, () => {
+		if (!clipboardRef.current) return;
+		const clone = JSON.parse(JSON.stringify(clipboardRef.current));
+		const regenerateIds = (item) => {
+			item.id = genId(item.type);
+			if (item.children) item.children.forEach(regenerateIds);
+		};
+		regenerateIds(clone);
+		clone.name = `${clone.name || clone.type} (Copy)`;
+		mutateTree((root) => {
+			let parentId = tree.root?.id;
+			let insertIdx = undefined;
+			if (selectedNodeId) {
+				const selected = findNode(root, selectedNodeId);
+				if (selected && isContainerElement(selected.type)) {
+					parentId = selected.id;
+				} else if (selected) {
+					const parent = findParentNode(root, selected.id);
+					if (parent && isContainerElement(parent.type)) {
+						parentId = parent.id;
+						const idx = (parent.children || []).findIndex((c) => c.id === selected.id);
+						if (idx !== -1) insertIdx = idx + 1;
+					}
+				}
+			}
+			const pasteRec = (n) => {
+				if (n.id === parentId) {
+					const children = [...n.children || []];
+					if (insertIdx !== undefined) {
+						children.splice(insertIdx, 0, clone);
+					} else {
+						children.push(clone);
+					}
+					return {
+						...n,
+						children
+					};
+				}
+				if (n.children) {
+					return {
+						...n,
+						children: n.children.map(pasteRec)
+					};
+				}
+				return n;
+			};
+			return pasteRec(root);
+		});
+		setSelectedNodeId(clone.id);
+		showToast(`Pasted "${clone.name || clone.type}"`);
+	}, (nodeId, direction, step) => {
+		mutateTree((root) => {
+			const nudgeRec = (n) => {
+				if (n.id === nodeId) {
+					const bpStyles = { ...n.styles?.[currentBreakpoint] || {} };
+					if (bpStyles.position === "absolute") {
+						const currentLeft = parseFloat(String(bpStyles.left || "0")) || 0;
+						const currentTop = parseFloat(String(bpStyles.top || "0")) || 0;
+						if (direction === "ArrowLeft") bpStyles.left = `${currentLeft - step}px`;
+						if (direction === "ArrowRight") bpStyles.left = `${currentLeft + step}px`;
+						if (direction === "ArrowUp") bpStyles.top = `${currentTop - step}px`;
+						if (direction === "ArrowDown") bpStyles.top = `${currentTop + step}px`;
+					} else {
+						const currentMarginTop = parseFloat(String(bpStyles.marginTop || "0")) || 0;
+						const currentMarginLeft = parseFloat(String(bpStyles.marginLeft || "0")) || 0;
+						if (direction === "ArrowUp") bpStyles.marginTop = `${currentMarginTop - step}px`;
+						if (direction === "ArrowDown") bpStyles.marginTop = `${currentMarginTop + step}px`;
+						if (direction === "ArrowLeft") bpStyles.marginLeft = `${currentMarginLeft - step}px`;
+						if (direction === "ArrowRight") bpStyles.marginLeft = `${currentMarginLeft + step}px`;
+					}
+					return {
+						...n,
+						styles: {
+							...n.styles,
+							[currentBreakpoint]: bpStyles
+						}
+					};
+				}
+				if (n.children) return {
+					...n,
+					children: n.children.map(nudgeRec)
+				};
+				return n;
+			};
+			return nudgeRec(root);
+		});
+	}, root-section] @ http://127.0.0.1:5173/@vite/client:364
+[  662008ms] [ERROR] Access to XMLHttpRequest at 'http://127.0.0.1:8000/api/pages/dc54b334-307c-4f4b-9f97-3255f0fed344' from origin 'http://127.0.0.1:5173' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5173/admin/builder/dc54b334-307c-4f4b-9f97-3255f0fed344:1
+[  662009ms] [ERROR] Autosave error: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:2756:16)
+    at Axios$1.request (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:3773:37)
+    at async http://127.0.0.1:5173/src/pages/PageBuilderPage.tsx?t=1795158697588:202:4
+    at async http://127.0.0.1:5173/src/components/builder/hooks/useAutosave.ts:21:5 @ http://127.0.0.1:5173/@vite/client:364
+[  662009ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/pages/dc54b334-307c-4f4b-9f97-3255f0fed344:1
+[  679775ms] [ERROR] Access to XMLHttpRequest at 'http://127.0.0.1:8000/api/pages/dc54b334-307c-4f4b-9f97-3255f0fed344' from origin 'http://127.0.0.1:5173' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5173/admin/builder/dc54b334-307c-4f4b-9f97-3255f0fed344:1
+[  679775ms] [ERROR] Autosave error: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:2756:16)
+    at Axios$1.request (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:3773:37)
+    at async http://127.0.0.1:5173/src/pages/PageBuilderPage.tsx?t=1795158715656:202:4
+    at async http://127.0.0.1:5173/src/components/builder/hooks/useAutosave.ts:21:5 @ http://127.0.0.1:5173/@vite/client:364
+[  679775ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/pages/dc54b334-307c-4f4b-9f97-3255f0fed344:1
+[  689104ms] [ERROR] Access to XMLHttpRequest at 'http://127.0.0.1:8000/api/pages/dc54b334-307c-4f4b-9f97-3255f0fed344' from origin 'http://127.0.0.1:5173' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5173/admin/builder/dc54b334-307c-4f4b-9f97-3255f0fed344:1
+[  689105ms] [ERROR] Autosave error: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:2756:16)
+    at Axios$1.request (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:3773:37)
+    at async http://127.0.0.1:5173/src/pages/PageBuilderPage.tsx?t=1795158724973:202:4
+    at async http://127.0.0.1:5173/src/components/builder/hooks/useAutosave.ts:21:5 @ http://127.0.0.1:5173/@vite/client:364
+[  689105ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/pages/dc54b334-307c-4f4b-9f97-3255f0fed344:1
+[  818826ms] [ERROR] Access to XMLHttpRequest at 'http://127.0.0.1:8000/api/pages/dc54b334-307c-4f4b-9f97-3255f0fed344' from origin 'http://127.0.0.1:5173' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5173/admin/builder/dc54b334-307c-4f4b-9f97-3255f0fed344:1
+[  818827ms] [ERROR] Autosave error: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:2756:16)
+    at Axios$1.request (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:3773:37)
+    at async http://127.0.0.1:5173/src/pages/PageBuilderPage.tsx?t=1795158854319:202:4
+    at async http://127.0.0.1:5173/src/components/builder/hooks/useAutosave.ts:21:5 @ http://127.0.0.1:5173/@vite/client:364
+[  818827ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/pages/dc54b334-307c-4f4b-9f97-3255f0fed344:1
+[  824877ms] [ERROR] Access to XMLHttpRequest at 'http://127.0.0.1:8000/api/pages/dc54b334-307c-4f4b-9f97-3255f0fed344' from origin 'http://127.0.0.1:5173' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5173/admin/builder/dc54b334-307c-4f4b-9f97-3255f0fed344:1
+[  824877ms] [ERROR] Autosave error: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:2756:16)
+    at Axios$1.request (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:3773:37)
+    at async http://127.0.0.1:5173/src/pages/PageBuilderPage.tsx?t=1795158860824:202:4
+    at async http://127.0.0.1:5173/src/components/builder/hooks/useAutosave.ts:21:5 @ http://127.0.0.1:5173/@vite/client:364
+[  824878ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/pages/dc54b334-307c-4f4b-9f97-3255f0fed344:1
+[  900049ms] [ERROR] Access to XMLHttpRequest at 'http://127.0.0.1:8000/api/pages/dc54b334-307c-4f4b-9f97-3255f0fed344' from origin 'http://127.0.0.1:5173' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5173/admin/builder/dc54b334-307c-4f4b-9f97-3255f0fed344:1
+[  900050ms] [ERROR] Autosave error: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:2756:16)
+    at Axios$1.request (http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=db2a6804:3773:37)
+    at async http://127.0.0.1:5173/src/pages/PageBuilderPage.tsx?t=1795158935299:202:4
+    at async http://127.0.0.1:5173/src/components/builder/hooks/useAutosave.ts:21:5 @ http://127.0.0.1:5173/@vite/client:364
+[  900050ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/pages/dc54b334-307c-4f4b-9f97-3255f0fed344:1

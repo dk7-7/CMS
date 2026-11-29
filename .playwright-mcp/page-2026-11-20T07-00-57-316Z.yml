@@ -1,0 +1,123 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - button "CMS" [ref=e6] [cursor=pointer]
+        - generic [ref=e11]:
+          - textbox "Untitled Page" [ref=e12]: Visual Page
+          - generic [ref=e13]: Visual Studio
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - button "1280px" [ref=e16] [cursor=pointer]
+          - button "768px" [ref=e20] [cursor=pointer]
+          - button "375px" [ref=e24] [cursor=pointer]
+        - generic [ref=e29]:
+          - button "Undo (Ctrl+Z)" [disabled] [ref=e30] [cursor=pointer]
+          - button "Redo (Ctrl+Y)" [disabled] [ref=e34] [cursor=pointer]
+      - generic [ref=e38]:
+        - generic "Last saved at 12:30:43 PM" [ref=e228]: Save Failed
+        - button "CMS Collections & Datasets" [ref=e41] [cursor=pointer]
+        - button "Version History & Restore" [ref=e46] [cursor=pointer]
+        - button "Page SEO & URL Settings" [ref=e51] [cursor=pointer]
+        - button "Preview" [ref=e55] [cursor=pointer]
+        - button "Save Draft" [ref=e60] [cursor=pointer]
+        - button "Publish" [ref=e61] [cursor=pointer]
+    - generic [ref=e66]:
+      - complementary [ref=e67]:
+        - generic [ref=e68]:
+          - button "Add Elements" [ref=e69] [cursor=pointer]
+          - button "Layers Tree" [ref=e73] [cursor=pointer]
+        - generic [ref=e79]:
+          - generic [ref=e80]:
+            - button "Basics" [ref=e81] [cursor=pointer]
+            - button "Layout" [ref=e85] [cursor=pointer]
+            - button "Content" [ref=e89] [cursor=pointer]
+            - button "Forms" [ref=e93] [cursor=pointer]
+            - button "Nav" [ref=e100] [cursor=pointer]
+          - generic [ref=e105]:
+            - paragraph [ref=e106]: "Drag onto canvas or click to insert:"
+            - button [ref=e107]:
+              - generic [ref=e110]:
+                - heading "Heading" [level=4] [ref=e111]
+                - paragraph [ref=e112]: Header text for titles and subtitles
+            - button [ref=e113]:
+              - generic [ref=e117]:
+                - heading "Paragraph Text" [level=4] [ref=e118]
+                - paragraph [ref=e119]: Body text with typography controls
+            - button [ref=e120]:
+              - generic [ref=e128]:
+                - heading "Action Button" [level=4] [ref=e129]
+                - paragraph [ref=e130]: Call-to-action button or link
+            - button [ref=e131]:
+              - generic [ref=e137]:
+                - heading "Image" [level=4] [ref=e138]
+                - paragraph [ref=e139]: Responsive visual image or graphic
+            - button [ref=e140]:
+              - generic [ref=e145]:
+                - heading "Video Player" [level=4] [ref=e146]
+                - paragraph [ref=e147]: Embedded video player or MP4 stream
+            - button [ref=e148]:
+              - generic [ref=e151]:
+                - heading "Divider Line" [level=4] [ref=e152]
+                - paragraph [ref=e153]: Horizontal separator line
+            - button [ref=e154]:
+              - generic [ref=e159]:
+                - heading "Spacer" [level=4] [ref=e160]
+                - paragraph [ref=e161]: Adjustable blank vertical spacing
+      - generic [ref=e163]:
+        - generic [ref=e164]:
+          - button "Zoom Out (-10%)" [ref=e165] [cursor=pointer]
+          - generic [ref=e169]: 63%
+          - button "Zoom In (+10%)" [ref=e170] [cursor=pointer]
+          - button "Fit" [ref=e175] [cursor=pointer]
+          - button "Reset Zoom to 100%" [ref=e182] [cursor=pointer]
+        - generic [ref=e191]:
+          - generic: Hero Section
+          - generic [ref=e192]:
+            - generic [ref=e193]:
+              - generic [ref=e233]:
+                - generic [ref=e234]:
+                  - generic [ref=e235] [cursor=pointer]: Hero Section ›
+                  - generic [ref=e236]: Hero Heading
+                - generic "Drag to Free Position" [ref=e237]
+                - button "Duplicate (Ctrl+D)" [ref=e243] [cursor=pointer]
+                - button "Bring Forward" [ref=e247] [cursor=pointer]
+                - button "Send Backward" [ref=e250] [cursor=pointer]
+                - button "Delete (Delete)" [ref=e253] [cursor=pointer]
+              - heading "Design Visual Experiences with Studio Precision" [level=1] [ref=e194]
+            - generic [ref=e195]:
+              - generic: Subtitle
+              - generic [ref=e196]: Freeform drag, precision alignment snapping, 8-point handles, and responsive breakpoints.
+            - generic [ref=e198]:
+              - generic: Call to Action
+              - generic [ref=e199] [cursor=pointer]: Click Me
+      - complementary [ref=e200]:
+        - generic [ref=e201]:
+          - generic [ref=e265]:
+            - textbox [ref=e266]: Hero Heading
+            - generic [ref=e267]:
+              - generic [ref=e268]: heading
+              - generic [ref=e269]: • DESKTOP
+          - generic [ref=e270]:
+            - button "Duplicate Element (Ctrl+D)" [ref=e271] [cursor=pointer]
+            - button "Delete Element (Delete)" [ref=e275] [cursor=pointer]
+        - generic [ref=e220]:
+          - button "Content" [ref=e279] [cursor=pointer]
+          - button "Type" [ref=e282] [cursor=pointer]
+          - button "Layout" [ref=e286] [cursor=pointer]
+          - button "Style" [ref=e290] [cursor=pointer]
+          - button "CMS" [ref=e298] [cursor=pointer]
+        - generic [ref=e305]:
+          - generic [ref=e306]:
+            - generic [ref=e307]: Text Content
+            - textbox [ref=e308]: Design Visual Experiences with Studio Precision
+          - generic [ref=e309]:
+            - generic [ref=e310]: Heading Tag Level
+            - combobox [ref=e311]:
+              - option "H1 (Main Page Title)" [selected]
+              - option "H2 (Major Section Title)"
+              - option "H3 (Subheading)"
+              - option "H4 (Card Headline)"
+              - option "H5 (Small Headline)"
+              - option "H6 (Eyebrow Tag)"
+  - status [ref=e227]

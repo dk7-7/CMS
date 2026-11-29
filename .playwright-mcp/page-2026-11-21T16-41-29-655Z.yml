@@ -1,0 +1,107 @@
+- generic [ref=f2e2]:
+  - generic [ref=f2e3]:
+    - banner [ref=f2e4]:
+      - generic [ref=f2e5]:
+        - button "CMS" [ref=f2e6] [cursor=pointer]
+        - generic [ref=f2e11]:
+          - textbox "Untitled Page" [ref=f2e12]: Visual Page
+          - generic [ref=f2e13]: Visual Page Builder
+      - generic [ref=f2e14]:
+        - generic [ref=f2e15]:
+          - button "1280px" [ref=f2e16] [cursor=pointer]
+          - button "768px" [ref=f2e20] [cursor=pointer]
+          - button "375px" [ref=f2e24] [cursor=pointer]
+        - generic [ref=f2e29]:
+          - button "Undo (Ctrl+Z)" [disabled] [ref=f2e30] [cursor=pointer]
+          - button "Redo (Ctrl+Y)" [disabled] [ref=f2e34] [cursor=pointer]
+      - generic [ref=f2e38]:
+        - generic "Last saved at 10:11:29 PM" [ref=f2e39]: ● Unsaved
+        - button "CMS Collections & Datasets" [ref=f2e41] [cursor=pointer]
+        - button "Version History & Restore" [ref=f2e46] [cursor=pointer]
+        - button "Page SEO & URL Settings" [ref=f2e51] [cursor=pointer]
+        - button "Preview" [ref=f2e55] [cursor=pointer]
+        - button "Save Draft" [ref=f2e60] [cursor=pointer]
+        - button "Publish" [ref=f2e61] [cursor=pointer]
+    - generic [ref=f2e66]:
+      - complementary [ref=f2e67]:
+        - generic [ref=f2e68]:
+          - button "Add Elements" [ref=f2e69] [cursor=pointer]
+          - button "Layers (4)" [ref=f2e74] [cursor=pointer]
+        - generic [ref=f2e80]:
+          - generic [ref=f2e81]:
+            - button "Basics" [ref=f2e82] [cursor=pointer]
+            - button "Layout" [ref=f2e86] [cursor=pointer]
+            - button "Content" [ref=f2e90] [cursor=pointer]
+            - button "Forms" [ref=f2e94] [cursor=pointer]
+            - button "Nav" [ref=f2e101] [cursor=pointer]
+          - generic [ref=f2e107]:
+            - button [ref=f2e108]:
+              - generic [ref=f2e111]:
+                - heading "Heading" [level=4] [ref=f2e113]
+                - paragraph [ref=f2e114]: Header text for titles and subtitles
+            - button [ref=f2e115]:
+              - generic [ref=f2e119]:
+                - heading "Paragraph Text" [level=4] [ref=f2e121]
+                - paragraph [ref=f2e122]: Body text with modern sans-serif typography
+            - button [ref=f2e123]:
+              - generic [ref=f2e131]:
+                - heading "Action Button" [level=4] [ref=f2e133]
+                - paragraph [ref=f2e134]: Clickable call-to-action button
+            - button [ref=f2e135]:
+              - generic [ref=f2e141]:
+                - heading "Image" [level=4] [ref=f2e143]
+                - paragraph [ref=f2e144]: Responsive image with 16:9 ratio and rounded corners
+            - button [ref=f2e145]:
+              - generic [ref=f2e150]:
+                - heading "Video Player" [level=4] [ref=f2e152]
+                - paragraph [ref=f2e153]: Embedded video player or MP4 stream
+            - button [ref=f2e154]:
+              - generic [ref=f2e157]:
+                - heading "Divider Line" [level=4] [ref=f2e159]
+                - paragraph [ref=f2e160]: Subtle separator line between blocks
+            - button [ref=f2e161]:
+              - generic [ref=f2e166]:
+                - heading "Spacer" [level=4] [ref=f2e168]
+                - paragraph [ref=f2e169]: Adjustable blank vertical spacing
+      - generic [ref=f2e171]:
+        - generic [ref=f2e172]:
+          - button "Zoom Out (-10%)" [ref=f2e173] [cursor=pointer]
+          - generic [ref=f2e177]: 63%
+          - button "Zoom In (+10%)" [ref=f2e178] [cursor=pointer]
+          - button "Fit" [ref=f2e183] [cursor=pointer]
+          - button "Reset Zoom to 100%" [ref=f2e190] [cursor=pointer]
+        - generic [ref=f2e199]:
+          - generic: Hero Section
+          - generic [ref=f2e200]:
+            - generic [ref=f2e201]:
+              - generic: Hero Heading
+              - heading "Build Exceptional Web Experiences with Speed" [level=1] [ref=f2e202]
+            - generic [ref=f2e203]:
+              - generic: Subtitle
+              - paragraph [ref=f2e205]: Design responsive, high-converting digital experiences with precision snapping, 8-point handles, and live CMS binding.
+            - generic [ref=f2e206]:
+              - generic: Call to Action
+              - generic [ref=f2e207] [cursor=pointer]: Explore CMS Collections
+      - complementary [ref=f2e208]:
+        - generic [ref=f2e209]:
+          - heading "Page Settings" [level=3] [ref=f2e210]
+          - paragraph [ref=f2e211]: Configure global SEO metadata and page attributes.
+        - generic [ref=f2e212]:
+          - generic [ref=f2e213]:
+            - generic [ref=f2e214]: Page Title
+            - textbox "Home, About, Pricing..." [ref=f2e215]: Visual Page
+          - generic [ref=f2e216]:
+            - generic [ref=f2e217]: URL Slug
+            - generic [ref=f2e218]:
+              - generic [ref=f2e219]: /pages/
+              - textbox "slug-name" [ref=f2e220]: visual-page
+          - generic [ref=f2e221]:
+            - generic [ref=f2e222]: Meta Description
+            - textbox "Search engine summary..." [ref=f2e223]: Designed visually with Aether Visual Page Builder.
+          - generic [ref=f2e224]:
+            - generic [ref=f2e225]: OG Social Image URL
+            - textbox "https://..." [ref=f2e227]
+        - generic [ref=f2e229]:
+          - generic [ref=f2e230]: Canvas Hint
+          - paragraph [ref=f2e234]: Click any element on the visual canvas to inspect and edit its properties.
+  - status [ref=f2e235]

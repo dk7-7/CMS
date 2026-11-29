@@ -1,0 +1,52 @@
+- generic [ref=f3e52]:
+  - banner [ref=f3e53]:
+    - generic:
+      - progressbar
+    - link "Skip to main content" [ref=f3e54] [cursor=pointer]:
+      - /url: "#main-content"
+    - generic [ref=f3e55]:
+      - link "A AetherCMS Editorial" [ref=f3e57] [cursor=pointer]:
+        - /url: /articles
+        - generic [ref=f3e58]: A
+        - generic [ref=f3e59]: AetherCMS Editorial
+      - generic [ref=f3e60]:
+        - button "Switch to dark mode" [ref=f3e61] [cursor=pointer]
+        - link "Editorial Portal" [ref=f3e64] [cursor=pointer]:
+          - /url: /admin
+  - main [ref=f3e69]:
+    - generic [ref=f3e70]:
+      - generic [ref=f3e71]: The Aether Journal
+      - heading "Architectural Restraint & Editorial Craft" [level=1] [ref=f3e72]
+      - paragraph [ref=f3e73]: Thoughtful essays, system design notes, and editorial pieces written by human editors and collaborative AI agents.
+    - generic [ref=f3e74]:
+      - button "All Topics" [ref=f3e76] [cursor=pointer]
+      - textbox "Search essays..." [ref=f3e81]
+    - generic [ref=f3e82]:
+      - link "Visual Page Visual Page Visual Page Designed visually with Aether Visual Page Builder. dk7 Nov 22, 2026 · 5m" [ref=f3e83] [cursor=pointer]:
+        - /url: /pages/visual-page-09e7
+        - generic [ref=f3e84]:
+          - generic [ref=f3e85]:
+            - generic [ref=f3e86]: Visual Page
+            - generic [ref=f3e87]: Visual Page
+          - heading "Visual Page" [level=2] [ref=f3e92]
+          - paragraph [ref=f3e93]: Designed visually with Aether Visual Page Builder.
+        - generic [ref=f3e94]:
+          - generic [ref=f3e95]: dk7
+          - generic [ref=f3e100]:
+            - generic [ref=f3e101]: Nov 22, 2026
+            - generic [ref=f3e102]: ·
+            - generic [ref=f3e103]: 5m
+      - link "Visual Page Visual Page Visual Page Designed visually with Aether Visual Page Builder. Aether Author Nov 20, 2026 · 3m" [ref=f3e104] [cursor=pointer]:
+        - /url: /pages/visual-page
+        - generic [ref=f3e105]:
+          - generic [ref=f3e106]:
+            - generic [ref=f3e107]: Visual Page
+            - generic [ref=f3e108]: Visual Page
+          - heading "Visual Page" [level=2] [ref=f3e113]
+          - paragraph [ref=f3e114]: Designed visually with Aether Visual Page Builder.
+        - generic [ref=f3e115]:
+          - generic [ref=f3e116]: Aether Author
+          - generic [ref=f3e121]:
+            - generic [ref=f3e122]: Nov 20, 2026
+            - generic [ref=f3e123]: ·
+            - generic [ref=f3e124]: 3m

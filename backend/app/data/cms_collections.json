@@ -1,0 +1,78 @@
+{
+  "collections": [
+    {
+      "id": "col-blog-posts",
+      "name": "Blog Posts",
+      "slug": "blog-posts",
+      "description": "Company articles and editorial stories",
+      "fields": [
+        {
+          "name": "Title",
+          "key": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Author",
+          "key": "author",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "Cover Image",
+          "key": "cover_image",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "Excerpt",
+          "key": "excerpt",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "Content",
+          "key": "content",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "created_at": "2026-11-20T05:43:17.702934+00:00",
+      "updated_at": "2026-11-20T05:43:17.702934+00:00"
+    }
+  ],
+  "items": {
+    "col-blog-posts": [
+      {
+        "id": "post-1",
+        "collection_id": "col-blog-posts",
+        "collection_slug": "blog-posts",
+        "data": {
+          "title": "Introducing Modern Drag and Drop in Aether CMS",
+          "author": "Antigravity Engineering",
+          "cover_image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80",
+          "excerpt": "Build responsive visual pages directly in your browser with sub-pixel snapping.",
+          "content": "Designing modern websites requires precise layout control and fluid responsiveness."
+        },
+        "status": "published",
+        "created_at": "2026-11-20T05:43:17.702934+00:00",
+        "updated_at": "2026-11-20T05:43:17.702934+00:00"
+      },
+      {
+        "id": "post-2",
+        "collection_id": "col-blog-posts",
+        "collection_slug": "blog-posts",
+        "data": {
+          "title": "Mastering Responsive Breakpoints",
+          "author": "Elena Vance",
+          "cover_image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
+          "excerpt": "How cascading styles empower designers across Desktop, Tablet, and Mobile devices.",
+          "content": "A deep dive into breakpoint cascading and fluid typography rules."
+        },
+        "status": "published",
+        "created_at": "2026-11-20T05:43:17.702934+00:00",
+        "updated_at": "2026-11-20T05:43:17.702934+00:00"
+      }
+    ]
+  }
+}

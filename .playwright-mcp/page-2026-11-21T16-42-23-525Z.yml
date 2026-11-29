@@ -1,0 +1,17 @@
+- generic [ref=f5e4]:
+  - generic [ref=f5e11]:
+    - heading "AetherCMS" [level=1] [ref=f5e12]
+    - paragraph [ref=f5e13]: AI-Native Content Management System
+  - generic [ref=f5e14]:
+    - button "Sign In" [ref=f5e15]
+    - button "Register" [ref=f5e19]
+  - generic [ref=f5e23]:
+    - generic [ref=f5e24]:
+      - generic [ref=f5e25]: Email Address
+      - textbox "Email Address" [ref=f5e26]:
+        - /placeholder: name@company.com
+    - generic [ref=f5e27]:
+      - generic [ref=f5e28]: Password
+      - textbox "Password" [ref=f5e29]:
+        - /placeholder: ••••••••
+    - button "Sign In" [ref=f5e30]

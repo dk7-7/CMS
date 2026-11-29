@@ -1,0 +1,29 @@
+- generic [ref=f3e2]:
+  - generic [ref=f3e3]:
+    - banner [ref=f3e4]:
+      - generic [ref=f3e5]:
+        - button "CMS" [ref=f3e6] [cursor=pointer]
+        - generic [ref=f3e11]:
+          - textbox "Untitled Page" [ref=f3e12]: Visual Page
+          - generic [ref=f3e13]: Visual Page Builder
+      - generic [ref=f3e14]:
+        - generic [ref=f3e15]:
+          - button "1280px" [ref=f3e16] [cursor=pointer]
+          - button "768px" [ref=f3e20] [cursor=pointer]
+          - button "375px" [ref=f3e24] [cursor=pointer]
+        - generic [ref=f3e29]:
+          - button "Undo (Ctrl+Z)" [disabled] [ref=f3e30] [cursor=pointer]
+          - button "Redo (Ctrl+Y)" [disabled] [ref=f3e34] [cursor=pointer]
+      - generic [ref=f3e38]:
+        - generic "Last saved at 12:46:50 PM" [ref=f3e236]: Save Failed
+        - button "CMS Collections & Datasets" [ref=f3e41] [cursor=pointer]
+        - button "Version History & Restore" [ref=f3e46] [cursor=pointer]
+        - button "Page SEO & URL Settings" [ref=f3e51] [cursor=pointer]
+        - button "Edit" [active] [ref=f3e500] [cursor=pointer]
+        - button "Save Draft" [ref=f3e60] [cursor=pointer]
+        - button "Publish" [ref=f3e61] [cursor=pointer]
+    - generic [ref=f3e507]:
+      - heading "Build Exceptional Web Experiences with Speed" [level=1] [ref=f3e508]
+      - paragraph [ref=f3e510]: Design responsive, high-converting digital experiences with precision snapping, 8-point handles, and live CMS binding.
+      - generic [ref=f3e511] [cursor=pointer]: Explore CMS Collections
+  - status [ref=f3e235]

@@ -1,0 +1,122 @@
+- generic [ref=f3e2]:
+  - generic [ref=f3e3]:
+    - banner [ref=f3e4]:
+      - generic [ref=f3e5]:
+        - button "CMS" [ref=f3e6] [cursor=pointer]
+        - generic [ref=f3e11]:
+          - textbox "Untitled Page" [ref=f3e12]: Visual Page
+          - generic [ref=f3e13]: Visual Page Builder
+      - generic [ref=f3e14]:
+        - generic [ref=f3e15]:
+          - button "1280px" [active] [ref=f3e16] [cursor=pointer]
+          - button "768px" [ref=f3e20] [cursor=pointer]
+          - button "375px" [ref=f3e24] [cursor=pointer]
+        - generic [ref=f3e29]:
+          - button "Undo (Ctrl+Z)" [disabled] [ref=f3e30] [cursor=pointer]
+          - button "Redo (Ctrl+Y)" [disabled] [ref=f3e34] [cursor=pointer]
+      - generic [ref=f3e38]:
+        - generic "Last saved at 12:46:50 PM" [ref=f3e236]: Save Failed
+        - button "CMS Collections & Datasets" [ref=f3e41] [cursor=pointer]
+        - button "Version History & Restore" [ref=f3e46] [cursor=pointer]
+        - button "Page SEO & URL Settings" [ref=f3e51] [cursor=pointer]
+        - button "Preview" [ref=f3e512] [cursor=pointer]
+        - button "Save Draft" [ref=f3e60] [cursor=pointer]
+        - button "Publish" [ref=f3e61] [cursor=pointer]
+    - generic [ref=f3e66]:
+      - complementary [ref=f3e516]:
+        - generic [ref=f3e517]:
+          - button "Add Elements" [ref=f3e518] [cursor=pointer]
+          - button "Layers (4)" [ref=f3e523] [cursor=pointer]
+        - generic [ref=f3e529]:
+          - generic [ref=f3e530]:
+            - button "Basics" [ref=f3e531] [cursor=pointer]
+            - button "Layout" [ref=f3e535] [cursor=pointer]
+            - button "Content" [ref=f3e539] [cursor=pointer]
+            - button "Forms" [ref=f3e543] [cursor=pointer]
+            - button "Nav" [ref=f3e550] [cursor=pointer]
+          - generic [ref=f3e556]:
+            - button [ref=f3e557]:
+              - generic [ref=f3e560]:
+                - heading "Heading" [level=4] [ref=f3e562]
+                - paragraph [ref=f3e563]: Header text for titles and subtitles
+            - button [ref=f3e564]:
+              - generic [ref=f3e568]:
+                - heading "Paragraph Text" [level=4] [ref=f3e570]
+                - paragraph [ref=f3e571]: Body text with modern sans-serif typography
+            - button [ref=f3e572]:
+              - generic [ref=f3e580]:
+                - heading "Action Button" [level=4] [ref=f3e582]
+                - paragraph [ref=f3e583]: Clickable call-to-action button
+            - button [ref=f3e584]:
+              - generic [ref=f3e590]:
+                - heading "Image" [level=4] [ref=f3e592]
+                - paragraph [ref=f3e593]: Responsive image with 16:9 ratio and rounded corners
+            - button [ref=f3e594]:
+              - generic [ref=f3e599]:
+                - heading "Video Player" [level=4] [ref=f3e601]
+                - paragraph [ref=f3e602]: Embedded video player or MP4 stream
+            - button [ref=f3e603]:
+              - generic [ref=f3e606]:
+                - heading "Divider Line" [level=4] [ref=f3e608]
+                - paragraph [ref=f3e609]: Subtle separator line between blocks
+            - button [ref=f3e610]:
+              - generic [ref=f3e615]:
+                - heading "Spacer" [level=4] [ref=f3e617]
+                - paragraph [ref=f3e618]: Adjustable blank vertical spacing
+      - generic [ref=f3e620]:
+        - generic [ref=f3e621]:
+          - button "Zoom Out (-10%)" [ref=f3e622] [cursor=pointer]
+          - generic [ref=f3e626]: 63%
+          - button "Zoom In (+10%)" [ref=f3e627] [cursor=pointer]
+          - button "Fit" [ref=f3e632] [cursor=pointer]
+          - button "Reset Zoom to 100%" [ref=f3e639] [cursor=pointer]
+        - generic [ref=f3e648]:
+          - generic: Hero Section
+          - generic [ref=f3e649]:
+            - generic [ref=f3e650]:
+              - generic [ref=f3e651]:
+                - generic [ref=f3e652]:
+                  - generic [ref=f3e653] [cursor=pointer]: Hero Section ›
+                  - generic [ref=f3e654]: Hero Heading
+                - generic "Drag to Free Position" [ref=f3e655]
+                - button "Duplicate (Ctrl+D)" [ref=f3e661] [cursor=pointer]
+                - button "Bring Forward" [ref=f3e665] [cursor=pointer]
+                - button "Send Backward" [ref=f3e668] [cursor=pointer]
+                - button "Delete (Delete)" [ref=f3e671] [cursor=pointer]
+              - heading "Build Exceptional Web Experiences with Speed" [level=1] [ref=f3e683]
+            - generic [ref=f3e684]:
+              - generic: Subtitle
+              - paragraph [ref=f3e686]: Design responsive, high-converting digital experiences with precision snapping, 8-point handles, and live CMS binding.
+            - generic [ref=f3e687]:
+              - generic: Call to Action
+              - generic [ref=f3e688] [cursor=pointer]: Explore CMS Collections
+      - complementary [ref=f3e689]:
+        - generic [ref=f3e690]:
+          - generic [ref=f3e691]:
+            - textbox [ref=f3e692]: Hero Heading
+            - generic [ref=f3e693]:
+              - generic [ref=f3e694]: heading
+              - generic [ref=f3e695]: • DESKTOP
+          - generic [ref=f3e697]:
+            - button "Duplicate Element (Ctrl+D)" [ref=f3e698] [cursor=pointer]
+            - button "Delete Element (Delete)" [ref=f3e702] [cursor=pointer]
+        - generic [ref=f3e716]:
+          - button "Content" [ref=f3e717] [cursor=pointer]
+          - button "Type" [ref=f3e720] [cursor=pointer]
+          - button "Layout" [ref=f3e724] [cursor=pointer]
+          - button "Style" [ref=f3e728] [cursor=pointer]
+          - button "CMS" [ref=f3e736] [cursor=pointer]
+        - generic [ref=f3e743]:
+          - generic [ref=f3e744]:
+            - generic [ref=f3e745]: Text Content
+            - textbox [ref=f3e746]: Build Exceptional Web Experiences with Speed
+          - generic [ref=f3e747]:
+            - generic [ref=f3e748]: Heading Tag Level
+            - combobox [ref=f3e749]:
+              - option "H1 (Main Page Title)" [selected]
+              - option "H2 (Major Section Title)"
+              - option "H3 (Subheading)"
+              - option "H4 (Card Headline)"
+              - option "H5 (Small Headline)"
+              - option "H6 (Eyebrow Tag)"
+  - status [ref=f3e235]

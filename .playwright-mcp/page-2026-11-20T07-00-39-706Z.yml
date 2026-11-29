@@ -1,0 +1,108 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - button "CMS" [ref=e6] [cursor=pointer]
+        - generic [ref=e11]:
+          - textbox "Untitled Page" [ref=e12]: Visual Page
+          - generic [ref=e13]: Visual Studio
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - button "1280px" [ref=e16] [cursor=pointer]
+          - button "768px" [ref=e20] [cursor=pointer]
+          - button "375px" [ref=e24] [cursor=pointer]
+        - generic [ref=e29]:
+          - button "Undo (Ctrl+Z)" [disabled] [ref=e30] [cursor=pointer]
+          - button "Redo (Ctrl+Y)" [disabled] [ref=e34] [cursor=pointer]
+      - generic [ref=e38]:
+        - generic "Last saved at 12:30:39 PM" [ref=e39]: ● Unsaved
+        - button "CMS Collections & Datasets" [ref=e41] [cursor=pointer]
+        - button "Version History & Restore" [ref=e46] [cursor=pointer]
+        - button "Page SEO & URL Settings" [ref=e51] [cursor=pointer]
+        - button "Preview" [ref=e55] [cursor=pointer]
+        - button "Save Draft" [ref=e60] [cursor=pointer]
+        - button "Publish" [ref=e61] [cursor=pointer]
+    - generic [ref=e66]:
+      - complementary [ref=e67]:
+        - generic [ref=e68]:
+          - button "Add Elements" [ref=e69] [cursor=pointer]
+          - button "Layers Tree" [ref=e73] [cursor=pointer]
+        - generic [ref=e79]:
+          - generic [ref=e80]:
+            - button "Basics" [ref=e81] [cursor=pointer]
+            - button "Layout" [ref=e85] [cursor=pointer]
+            - button "Content" [ref=e89] [cursor=pointer]
+            - button "Forms" [ref=e93] [cursor=pointer]
+            - button "Nav" [ref=e100] [cursor=pointer]
+          - generic [ref=e105]:
+            - paragraph [ref=e106]: "Drag onto canvas or click to insert:"
+            - button [ref=e107]:
+              - generic [ref=e110]:
+                - heading "Heading" [level=4] [ref=e111]
+                - paragraph [ref=e112]: Header text for titles and subtitles
+            - button [ref=e113]:
+              - generic [ref=e117]:
+                - heading "Paragraph Text" [level=4] [ref=e118]
+                - paragraph [ref=e119]: Body text with typography controls
+            - button [ref=e120]:
+              - generic [ref=e128]:
+                - heading "Action Button" [level=4] [ref=e129]
+                - paragraph [ref=e130]: Call-to-action button or link
+            - button [ref=e131]:
+              - generic [ref=e137]:
+                - heading "Image" [level=4] [ref=e138]
+                - paragraph [ref=e139]: Responsive visual image or graphic
+            - button [ref=e140]:
+              - generic [ref=e145]:
+                - heading "Video Player" [level=4] [ref=e146]
+                - paragraph [ref=e147]: Embedded video player or MP4 stream
+            - button [ref=e148]:
+              - generic [ref=e151]:
+                - heading "Divider Line" [level=4] [ref=e152]
+                - paragraph [ref=e153]: Horizontal separator line
+            - button [ref=e154]:
+              - generic [ref=e159]:
+                - heading "Spacer" [level=4] [ref=e160]
+                - paragraph [ref=e161]: Adjustable blank vertical spacing
+      - generic [ref=e163]:
+        - generic [ref=e164]:
+          - button "Zoom Out (-10%)" [ref=e165] [cursor=pointer]
+          - generic [ref=e169]: 63%
+          - button "Zoom In (+10%)" [ref=e170] [cursor=pointer]
+          - button "Fit" [ref=e175] [cursor=pointer]
+          - button "Reset Zoom to 100%" [ref=e182] [cursor=pointer]
+        - generic [ref=e191]:
+          - generic: Hero Section
+          - generic [ref=e192]:
+            - generic [ref=e193]:
+              - generic: Hero Heading
+              - heading "Design Visual Experiences with Studio Precision" [level=1] [ref=e194]
+            - generic [ref=e195]:
+              - generic: Subtitle
+              - generic [ref=e196]: Freeform drag, precision alignment snapping, 8-point handles, and responsive breakpoints.
+            - generic [ref=e198]:
+              - generic: Call to Action
+              - generic [ref=e199] [cursor=pointer]: Click Me
+      - complementary [ref=e200]:
+        - generic [ref=e201]:
+          - heading "Page Settings" [level=3] [ref=e202]
+          - paragraph [ref=e203]: Configure global SEO metadata and page attributes.
+        - generic [ref=e204]:
+          - generic [ref=e205]:
+            - generic [ref=e206]: Page Title
+            - textbox "Home, About, Pricing..." [ref=e207]: Visual Page
+          - generic [ref=e208]:
+            - generic [ref=e209]: URL Slug
+            - generic [ref=e210]:
+              - generic [ref=e211]: /pages/
+              - textbox "slug-name" [ref=e212]: visual-page
+          - generic [ref=e213]:
+            - generic [ref=e214]: Meta Description
+            - textbox "Search engine summary..." [ref=e215]: Designed visually with Aether Visual Page Builder.
+          - generic [ref=e216]:
+            - generic [ref=e217]: OG Social Image URL
+            - textbox "https://..." [ref=e219]
+        - generic [ref=e221]:
+          - generic [ref=e222]: Canvas Hint
+          - paragraph [ref=e226]: Click any element on the visual canvas to inspect and edit its properties.
+  - status [ref=e227]

@@ -1,0 +1,11 @@
+[     101ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=db2a6804:15803
+[     168ms] [ERROR] Failed to load published articles: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://localhost:5173/node_modules/.vite/deps/axios.js?v=db2a6804:2756:16)
+    at Axios$1.request (http://localhost:5173/node_modules/.vite/deps/axios.js?v=db2a6804:3773:37)
+    at async fetchPublishedArticles (http://localhost:5173/src/pages/ArticlesListPage.tsx:21:17) @ http://localhost:5173/@vite/client:364
+[     168ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8000/api/content?status=published:1
+[     168ms] [ERROR] Failed to load published articles: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://localhost:5173/node_modules/.vite/deps/axios.js?v=db2a6804:2756:16)
+    at Axios$1.request (http://localhost:5173/node_modules/.vite/deps/axios.js?v=db2a6804:3773:37)
+    at async fetchPublishedArticles (http://localhost:5173/src/pages/ArticlesListPage.tsx:21:17) @ http://localhost:5173/@vite/client:364
+[     169ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8000/api/content?status=published:1

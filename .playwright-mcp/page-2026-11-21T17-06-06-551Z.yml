@@ -1,0 +1,143 @@
+- generic [ref=f11e2]:
+  - generic [ref=f11e3]:
+    - banner [ref=f11e4]:
+      - generic [ref=f11e5]:
+        - button "CMS" [ref=f11e6] [cursor=pointer]
+        - generic [ref=f11e11]:
+          - textbox "Untitled Page" [ref=f11e12]: Visual Page
+          - generic [ref=f11e13]: Visual Page Builder
+      - generic [ref=f11e14]:
+        - generic [ref=f11e15]:
+          - button "1280px" [ref=f11e16] [cursor=pointer]
+          - button "768px" [ref=f11e20] [cursor=pointer]
+          - button "375px" [ref=f11e24] [cursor=pointer]
+        - generic [ref=f11e29]:
+          - button "Undo (Ctrl+Z)" [disabled] [ref=f11e30] [cursor=pointer]
+          - button "Redo (Ctrl+Y)" [disabled] [ref=f11e34] [cursor=pointer]
+      - generic [ref=f11e38]:
+        - generic "Last saved at 10:35:28 PM" [ref=f11e236]: Saved
+        - button "CMS Collections & Datasets" [ref=f11e41] [cursor=pointer]
+        - button "Version History & Restore" [ref=f11e46] [cursor=pointer]
+        - button "Page SEO & URL Settings" [ref=f11e51] [cursor=pointer]
+        - button "Preview" [ref=f11e55] [cursor=pointer]
+        - button "Save Draft" [ref=f11e60] [cursor=pointer]
+        - button "Publish" [ref=f11e61] [cursor=pointer]
+    - generic [ref=f11e66]:
+      - complementary [ref=f11e67]:
+        - generic [ref=f11e68]:
+          - button "Add Elements" [ref=f11e69] [cursor=pointer]
+          - button "Layers (4)" [ref=f11e74] [cursor=pointer]
+        - generic [ref=f11e80]:
+          - generic [ref=f11e81]:
+            - button "Basics" [ref=f11e82] [cursor=pointer]
+            - button "Layout" [ref=f11e86] [cursor=pointer]
+            - button "Content" [ref=f11e90] [cursor=pointer]
+            - button "Forms" [ref=f11e94] [cursor=pointer]
+            - button "Nav" [ref=f11e101] [cursor=pointer]
+          - generic [ref=f11e107]:
+            - button [ref=f11e108]:
+              - generic [ref=f11e111]:
+                - heading "Heading" [level=4] [ref=f11e113]
+                - paragraph [ref=f11e114]: Header text for titles and subtitles
+            - button [ref=f11e115]:
+              - generic [ref=f11e119]:
+                - heading "Paragraph Text" [level=4] [ref=f11e121]
+                - paragraph [ref=f11e122]: Body text with modern sans-serif typography
+            - button [ref=f11e123]:
+              - generic [ref=f11e131]:
+                - heading "Action Button" [level=4] [ref=f11e133]
+                - paragraph [ref=f11e134]: Clickable call-to-action button
+            - button [ref=f11e135]:
+              - generic [ref=f11e141]:
+                - heading "Image" [level=4] [ref=f11e143]
+                - paragraph [ref=f11e144]: Responsive image with 16:9 ratio and rounded corners
+            - button [ref=f11e145]:
+              - generic [ref=f11e150]:
+                - heading "Video Player" [level=4] [ref=f11e152]
+                - paragraph [ref=f11e153]: Embedded video player or MP4 stream
+            - button [ref=f11e154]:
+              - generic [ref=f11e157]:
+                - heading "Divider Line" [level=4] [ref=f11e159]
+                - paragraph [ref=f11e160]: Subtle separator line between blocks
+            - button [ref=f11e161]:
+              - generic [ref=f11e166]:
+                - heading "Spacer" [level=4] [ref=f11e168]
+                - paragraph [ref=f11e169]: Adjustable blank vertical spacing
+      - generic [ref=f11e171]:
+        - generic [ref=f11e172]:
+          - button "Zoom Out (-10%)" [ref=f11e173] [cursor=pointer]
+          - generic [ref=f11e177]: 63%
+          - button "Zoom In (+10%)" [ref=f11e178] [cursor=pointer]
+          - button "Fit" [ref=f11e183] [cursor=pointer]
+          - button "Reset Zoom to 100%" [ref=f11e190] [cursor=pointer]
+        - generic [ref=f11e199]:
+          - generic: Hero Section
+          - generic [ref=f11e200]:
+            - generic [ref=f11e201]:
+              - generic [ref=f11e241]:
+                - generic [ref=f11e242]:
+                  - generic [ref=f11e243] [cursor=pointer]: Hero Section ›
+                  - generic [ref=f11e244]: Hero Heading
+                - generic "Drag to Free Position" [ref=f11e245]
+                - button "Duplicate (Ctrl+D)" [ref=f11e251] [cursor=pointer]
+                - button "Bring Forward" [ref=f11e255] [cursor=pointer]
+                - button "Send Backward" [ref=f11e258] [cursor=pointer]
+                - button "Delete (Delete)" [ref=f11e261] [cursor=pointer]
+              - heading "Build Exceptional Web Experiences with Speed" [level=1] [ref=f11e202]
+            - generic [ref=f11e203]:
+              - generic: Subtitle
+              - paragraph [ref=f11e205]: Design responsive, high-converting digital experiences with precision snapping, 8-point handles, and live CMS binding.
+            - generic [ref=f11e206]:
+              - generic: Call to Action
+              - generic [ref=f11e207] [cursor=pointer]: Explore CMS Collections
+      - complementary [ref=f11e273]:
+        - generic [ref=f11e274]:
+          - generic [ref=f11e275]:
+            - textbox [ref=f11e276]: Hero Heading
+            - generic [ref=f11e277]:
+              - generic [ref=f11e278]: heading
+              - generic [ref=f11e279]: • DESKTOP
+          - generic [ref=f11e280]:
+            - button "Duplicate Element (Ctrl+D)" [ref=f11e281] [cursor=pointer]
+            - button "Delete Element (Delete)" [ref=f11e285] [cursor=pointer]
+        - generic [ref=f11e289]:
+          - button "Content" [ref=f11e290] [cursor=pointer]
+          - button "Type" [ref=f11e293] [cursor=pointer]
+          - button "Layout" [ref=f11e297] [cursor=pointer]
+          - button "Style" [active] [ref=f11e301] [cursor=pointer]
+          - button "CMS" [ref=f11e309] [cursor=pointer]
+        - generic [ref=f11e384]:
+          - generic [ref=f11e385]:
+            - generic [ref=f11e386]: Background Color
+            - generic [ref=f11e388]:
+              - textbox [ref=f11e389] [cursor=pointer]: "#ffffff"
+              - textbox "#ffffff or transparent" [ref=f11e390]
+          - generic [ref=f11e391]:
+            - generic [ref=f11e392]:
+              - generic [ref=f11e393]: Corner Radius
+              - textbox "8px, 12px, 9999px" [ref=f11e395]
+            - generic [ref=f11e396]:
+              - generic [ref=f11e397]: Border Width
+              - textbox "1px, 2px" [ref=f11e399]
+          - generic [ref=f11e400]:
+            - generic [ref=f11e401]:
+              - generic [ref=f11e402]: Border Style
+              - combobox [ref=f11e403]:
+                - option "None" [selected]
+                - option "Solid"
+                - option "Dashed"
+                - option "Dotted"
+            - generic [ref=f11e404]:
+              - generic [ref=f11e405]: Border Color
+              - generic [ref=f11e406]:
+                - textbox [ref=f11e407] [cursor=pointer]: "#cfe3f7"
+                - textbox "#cfe3f7" [ref=f11e408]
+          - generic [ref=f11e409]:
+            - generic [ref=f11e410]: Box Shadow
+            - combobox [ref=f11e411]:
+              - option "None" [selected]
+              - option "Subtle (2xs)"
+              - option "Soft Shadow (Medium)"
+              - option "Floating Card (Large)"
+              - option "Deep Hero Elevation"
+  - status [ref=f11e235]

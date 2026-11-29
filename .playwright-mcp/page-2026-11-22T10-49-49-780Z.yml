@@ -1,0 +1,17 @@
+- generic [ref=f3e2]:
+  - banner [ref=f3e35]:
+    - generic [ref=f3e36]:
+      - link "All Articles" [ref=f3e37] [cursor=pointer]:
+        - /url: /articles
+      - link "AetherCMS Publication" [ref=f3e41] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f3e42]: AetherCMS
+        - generic [ref=f3e43]: Publication
+      - link "Dashboard →" [ref=f3e44] [cursor=pointer]:
+        - /url: /admin
+  - main [ref=f3e45]:
+    - generic [ref=f3e47]:
+      - heading "Design Visual Experiences with Studio Precision" [level=1] [ref=f3e48]
+      - generic [ref=f3e49]: Freeform drag, precision alignment snapping, 8-point handles, and responsive breakpoints.
+      - link "Click Me" [ref=f3e51] [cursor=pointer]:
+        - /url: "#"

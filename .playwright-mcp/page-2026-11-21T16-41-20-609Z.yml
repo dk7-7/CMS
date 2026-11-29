@@ -1,0 +1,215 @@
+- generic [ref=f1e3]:
+  - link "Skip to main content" [ref=f1e4] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f1e5]:
+    - generic [ref=f1e6]:
+      - link "A AetherCMS Human-in-the-Loop" [ref=f1e7] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f1e8]: A
+        - generic [ref=f1e9]:
+          - generic [ref=f1e10]: AetherCMS
+          - generic [ref=f1e11]: Human-in-the-Loop
+      - navigation [ref=f1e12]:
+        - link "Articles" [ref=f1e13] [cursor=pointer]:
+          - /url: /articles
+        - link "How it works" [ref=f1e14] [cursor=pointer]:
+          - /url: "#how-it-works"
+        - link "Features" [ref=f1e15] [cursor=pointer]:
+          - /url: "#features"
+      - generic [ref=f1e16]:
+        - button "Switch to dark mode" [ref=f1e17] [cursor=pointer]
+        - link "Login / Register" [ref=f1e20] [cursor=pointer]:
+          - /url: /auth
+  - main [ref=f1e25]:
+    - generic [ref=f1e28]:
+      - generic [ref=f1e29]:
+        - generic [ref=f1e30]:
+          - generic [ref=f1e34]: AI-Assisted Publishing Platform
+          - generic [ref=f1e36]: v1.0 Live
+        - heading "AI writes the draft. You decide what goes live." [level=1] [ref=f1e37]
+        - paragraph [ref=f1e38]: AetherCMS helps teams create, review and publish trustworthy content faster, with a human editor approving every article.
+        - generic [ref=f1e39]:
+          - link "View Webpages" [ref=f1e40] [cursor=pointer]:
+            - /url: /articles
+          - link "Login / Register" [ref=f1e44] [cursor=pointer]:
+            - /url: /auth
+        - generic [ref=f1e49]:
+          - generic [ref=f1e50]: Human-approved
+          - generic [ref=f1e55]: •
+          - generic [ref=f1e56]: Fully auditable
+          - generic [ref=f1e61]: •
+          - generic [ref=f1e62]: Open source
+      - generic [ref=f1e68]:
+        - generic [ref=f1e69]: editorial-approval-gate.app
+        - generic [ref=f1e75]:
+          - generic [ref=f1e76]:
+            - generic [ref=f1e77]:
+              - generic [ref=f1e78]: "Agent Proposal #104"
+              - generic [ref=f1e82]: Pending Editor Review
+            - 'heading "Architectural Restraint: How Human Gates Prevent AI Hallucinations" [level=4] [ref=f1e83]'
+            - paragraph [ref=f1e84]: "AetherCMS enforces strict state machines: agents can write proposals, but cannot mutate public tables without verified human sign-off."
+          - generic [ref=f1e85]:
+            - generic [ref=f1e86]:
+              - generic [ref=f1e87]: "@@ live-editorial-diff @@"
+              - generic [ref=f1e88]: +14 additions / -3 deletions
+            - paragraph [ref=f1e89]: + Every mutation emits an immutable audit event to activity_log.
+            - paragraph [ref=f1e90]: "- Direct auto-publishing enabled for autonomous bots."
+            - paragraph [ref=f1e91]: + Strict human approval queue choke point active.
+          - generic [ref=f1e92]:
+            - generic [ref=f1e97]:
+              - generic [ref=f1e98]: Editor Authorized
+              - text: Ready to publish live
+            - generic [ref=f1e99]: Sign-off verified
+        - generic [ref=f1e100]: Zero Hallucinations Live
+    - generic [ref=f1e106]:
+      - generic [ref=f1e107]:
+        - text: Workflow Pipeline
+        - heading "How AetherCMS Works" [level=2] [ref=f1e108]
+        - paragraph [ref=f1e109]: From automated AI proposal to public broadcast, every step is built around human oversight and transparent revision history.
+      - generic [ref=f1e110]:
+        - generic [ref=f1e112]:
+          - generic [ref=f1e113]: "01"
+          - generic [ref=f1e121]:
+            - generic [ref=f1e122]: Agent / Author
+            - heading "Draft" [level=3] [ref=f1e123]
+          - paragraph [ref=f1e124]: AI agents or authors generate structured article drafts, summaries, and SEO tags with citations.
+        - generic [ref=f1e129]:
+          - generic [ref=f1e130]: "02"
+          - generic [ref=f1e138]:
+            - generic [ref=f1e139]: Editor In-the-Loop
+            - heading "Review" [level=3] [ref=f1e140]
+          - paragraph [ref=f1e141]: Human editors inspect proposals with an interactive live diff comparing revisions and agent inputs.
+        - generic [ref=f1e146]:
+          - generic [ref=f1e147]: "03"
+          - generic [ref=f1e153]:
+            - generic [ref=f1e154]: Human Sign-Off
+            - heading "Approve" [level=3] [ref=f1e155]
+          - paragraph [ref=f1e156]: Strict approval choke point requires authenticated editorial sign-off. Unapproved items remain shielded.
+        - generic [ref=f1e161]:
+          - generic [ref=f1e162]: "04"
+          - generic [ref=f1e170]:
+            - generic [ref=f1e171]: Public Live
+            - heading "Publish" [level=3] [ref=f1e172]
+          - paragraph [ref=f1e173]: Clean editorial HTML and raw Markdown (?format=md) go live simultaneously for readers and crawlers.
+    - generic [ref=f1e174]:
+      - generic [ref=f1e175]:
+        - text: Role-Based Editorial Core
+        - heading "What You Can Do, By Role" [level=2] [ref=f1e176]
+        - paragraph [ref=f1e177]: Every participant has clear, role-enforced boundaries ensuring editorial trust and clean workflow separation.
+      - generic [ref=f1e178]:
+        - generic [ref=f1e179]:
+          - generic [ref=f1e180]:
+            - generic [ref=f1e181]: Public Access
+            - generic [ref=f1e186]:
+              - text: Public Exploration
+              - heading "Readers" [level=3] [ref=f1e187]
+            - paragraph [ref=f1e188]: Browse published editorial stories in a distraction-free, serif reading environment. Query knowledge documents with direct page and paragraph citations.
+          - generic [ref=f1e189]:
+            - generic [ref=f1e190]: Serif typography & sticky table of contents
+            - generic [ref=f1e193]: Direct cited document grounding
+            - generic [ref=f1e196]: Raw Markdown (?format=md) export
+        - generic [ref=f1e199]:
+          - generic [ref=f1e200]:
+            - generic [ref=f1e201]: Author Role
+            - generic [ref=f1e209]:
+              - text: Creative Studio
+              - heading "Authors" [level=3] [ref=f1e210]
+            - paragraph [ref=f1e211]: Draft articles with the Content Intelligence Agent, upload images and research PDFs, and submit proposals for human editorial review.
+          - generic [ref=f1e212]:
+            - generic [ref=f1e213]: AI outline & drafting assistant
+            - generic [ref=f1e216]: PDF document and media asset upload
+            - generic [ref=f1e219]: One-click submission for review
+        - generic [ref=f1e222]:
+          - generic [ref=f1e223]:
+            - generic [ref=f1e224]: Editor Role
+            - generic [ref=f1e230]:
+              - text: Quality Gatekeeper
+              - heading "Editors" [level=3] [ref=f1e231]
+            - paragraph [ref=f1e232]: Review incoming agent and author proposals, compare versions side-by-side with color-coded diffs, approve or reject with comments, and roll back changes.
+          - generic [ref=f1e233]:
+            - generic [ref=f1e234]: Visual diff inspector for every mutation
+            - generic [ref=f1e237]: Approval & rejection with feedback
+            - generic [ref=f1e240]: Single-click revision rollback
+    - generic [ref=f1e244]:
+      - generic [ref=f1e245]:
+        - text: Architectural Guarantees
+        - heading "Engineered for Editorial Trust" [level=2] [ref=f1e246]
+        - paragraph [ref=f1e247]: Combining the velocity of generative agents with the uncompromising precision of traditional journalistic publishing standards.
+      - generic [ref=f1e248]:
+        - generic [ref=f1e254]:
+          - heading "Human Approval Gate" [level=3] [ref=f1e255]
+          - paragraph [ref=f1e256]: No AI agent has direct write or publish permissions. All mutations create pending approval rows; human editors inspect the diff and authorize publication.
+        - generic [ref=f1e263]:
+          - heading "Version History & One-Click Rollback" [level=3] [ref=f1e264]
+          - paragraph [ref=f1e265]: Every approval automatically snapshots the previous revision. Editors can view side-by-side diffs and restore any historical version instantly.
+        - generic [ref=f1e270]:
+          - heading "Ask-Your-Documents Search with Page Citations" [level=3] [ref=f1e271]
+          - paragraph [ref=f1e272]: Retrieval-Augmented Generation (RAG) powered by Gemini embeddings and pgvector. Answers questions strictly grounded in uploaded PDFs with [Doc, Page] references.
+        - generic [ref=f1e278]:
+          - heading "Smart Image & Document Search" [level=3] [ref=f1e279]
+          - paragraph [ref=f1e280]: Multimodal semantic vector search. Gemini Vision analyzes uploaded images to generate descriptions and enable natural-language discovery.
+        - generic [ref=f1e286]:
+          - heading "Secure Roles & Permissions" [level=3] [ref=f1e287]
+          - paragraph [ref=f1e288]: Granular RBAC enforcing distinct capabilities for Admins, Editors, Authors, and Viewers. API endpoints are locked with strict token verification.
+        - generic [ref=f1e293]:
+          - heading "Full Audit Trail" [level=3] [ref=f1e294]
+          - paragraph [ref=f1e295]: Every state change and mutation triggers an event on the internal event bus, creating a permanent, auditable timeline in activity_log.
+    - generic [ref=f1e296]:
+      - generic [ref=f1e297]:
+        - generic [ref=f1e298]:
+          - text: From The Publication
+          - heading "Latest Articles" [level=2] [ref=f1e299]
+          - paragraph [ref=f1e300]: Thoughtful essays and editorial pieces verified and authorized by human editors.
+        - link "View all articles" [ref=f1e301] [cursor=pointer]:
+          - /url: /articles
+      - generic [ref=f1e305]:
+        - heading "No published articles yet" [level=3] [ref=f1e308]
+        - paragraph [ref=f1e309]: New essays and stories are currently in review. Check back shortly or log in to the editorial dashboard to draft stories.
+    - generic [ref=f1e311]:
+      - generic [ref=f1e312]:
+        - text: Safety Core
+        - heading "Our Editorial Commitments" [level=3] [ref=f1e313]
+      - generic [ref=f1e314]:
+        - generic [ref=f1e320]:
+          - heading "Strict Human Gate" [level=4] [ref=f1e321]
+          - paragraph [ref=f1e322]: Nothing is published without a person approving it.
+        - generic [ref=f1e329]:
+          - heading "Editorial Separation" [level=4] [ref=f1e330]
+          - paragraph [ref=f1e331]: Authors can't approve their own work.
+        - generic [ref=f1e338]:
+          - heading "Permanent Traceability" [level=4] [ref=f1e339]
+          - paragraph [ref=f1e340]: Every action and version rollback is logged.
+    - generic [ref=f1e343]:
+      - generic [ref=f1e344]: Human-in-the-Loop Publishing
+      - heading "Ready to publish with confidence?" [level=2] [ref=f1e349]
+      - paragraph [ref=f1e350]: Experience the harmony of intelligent draft generation and uncompromising human editorial standards.
+      - generic [ref=f1e351]:
+        - link "View Webpages" [ref=f1e352] [cursor=pointer]:
+          - /url: /articles
+        - link "Login / Register" [ref=f1e356] [cursor=pointer]:
+          - /url: /auth
+  - contentinfo [ref=f1e361]:
+    - generic [ref=f1e362]:
+      - generic [ref=f1e363]:
+        - generic [ref=f1e364]:
+          - link "A AetherCMS" [ref=f1e365] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f1e366]: A
+            - generic [ref=f1e367]: AetherCMS
+          - paragraph [ref=f1e368]: An AI-assisted publishing platform where generative agents draft and human editors authorize. Nothing is published without verified human approval.
+        - generic [ref=f1e369]:
+          - heading "Publication & Tools" [level=4] [ref=f1e370]
+          - list [ref=f1e371]:
+            - listitem [ref=f1e372]:
+              - link "Browse Articles" [ref=f1e373] [cursor=pointer]:
+                - /url: /articles
+            - listitem [ref=f1e374]:
+              - link "How It Works" [ref=f1e375] [cursor=pointer]:
+                - /url: "#how-it-works"
+            - listitem [ref=f1e376]:
+              - link "Core Features" [ref=f1e377] [cursor=pointer]:
+                - /url: "#features"
+            - listitem [ref=f1e378]:
+              - link "Editorial Portal" [ref=f1e379] [cursor=pointer]:
+                - /url: /admin
+      - paragraph [ref=f1e381]: Human-in-the-Loop • Verified Revisions • Open Architecture
